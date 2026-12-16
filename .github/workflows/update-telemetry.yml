@@ -1,4 +1,4 @@
-name: Update Sovereign Telemetry
+name: Update Doom Citadel Telemetry
 
 on:
   schedule:
@@ -8,7 +8,7 @@ on:
     branches:
       - main
     paths-ignore:
-      - "assets/stats-telemetry.svg"
+      - "assets/dossier.svg"
       - "assets/contribution-matrix.svg"
 
 permissions:
@@ -20,9 +20,9 @@ jobs:
     timeout-minutes: 5
     steps:
       - name: Checkout repository
-        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        uses: actions/checkout@v4
 
-      - name: Generate real GitHub telemetry SVGs
+      - name: Generate live Doctor Doom telemetry SVGs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_USERNAME: ${{ github.repository_owner }}
@@ -32,8 +32,8 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/stats-telemetry.svg assets/contribution-matrix.svg
+          git add assets/dossier.svg assets/contribution-matrix.svg
           if ! git diff --staged --quiet; then
-            git commit -m "chore(telemetry): refresh real GitHub stats and contribution matrix"
+            git commit -m "chore(telemetry): refresh Citadel telemetry & forge lattice"
             git push
           fi
