@@ -209,7 +209,7 @@ text{font-family:'JBM',ui-monospace,Menlo,Consolas,monospace}
       <g class="tile" style="animation-delay:0.12s">
         <rect x="0" y="0" width="194" height="94" rx="14" fill="#0B1310" stroke="#1E352B" stroke-width="1.2"/>
         <rect x="18" y="15" width="22" height="3" rx="1.5" fill="#10B981"/>
-        <text class="cz" x="18" y="58" font-size="31" fill="#F8FAFC">11</text>
+        <text class="cz" x="18" y="58" font-size="31" fill="#F8FAFC">12</text>
         <text class="jb" x="18" y="79" font-size="9.8" font-weight="700" fill="#94A3B8" letter-spacing="1.4">PUBLIC REPOS</text>
       </g>
     </g>
@@ -217,7 +217,7 @@ text{font-family:'JBM',ui-monospace,Menlo,Consolas,monospace}
       <g class="tile" style="animation-delay:0.20s">
         <rect x="0" y="0" width="194" height="94" rx="14" fill="#0B1310" stroke="#1E352B" stroke-width="1.2"/>
         <rect x="18" y="15" width="22" height="3" rx="1.5" fill="#D4AF37"/>
-        <text class="cz" x="18" y="58" font-size="31" fill="#F8FAFC">222</text>
+        <text class="cz" x="18" y="58" font-size="31" fill="#F8FAFC">94</text>
         <text class="jb" x="18" y="79" font-size="9.8" font-weight="700" fill="#94A3B8" letter-spacing="1.4">1Y COMMITS</text>
       </g>
     </g>
@@ -225,7 +225,7 @@ text{font-family:'JBM',ui-monospace,Menlo,Consolas,monospace}
       <g class="tile" style="animation-delay:0.28s">
         <rect x="0" y="0" width="194" height="94" rx="14" fill="#0B1310" stroke="#1E352B" stroke-width="1.2"/>
         <rect x="18" y="15" width="22" height="3" rx="1.5" fill="#34D399"/>
-        <text class="cz" x="18" y="58" font-size="31" fill="#F8FAFC">31</text>
+        <text class="cz" x="18" y="58" font-size="31" fill="#F8FAFC">23</text>
         <text class="jb" x="18" y="79" font-size="9.8" font-weight="700" fill="#94A3B8" letter-spacing="1.4">ACTIVE DAYS</text>
       </g>
     </g>
@@ -233,7 +233,7 @@ text{font-family:'JBM',ui-monospace,Menlo,Consolas,monospace}
       <g class="tile" style="animation-delay:0.36s">
         <rect x="0" y="0" width="194" height="94" rx="14" fill="#0B1310" stroke="#1E352B" stroke-width="1.2"/>
         <rect x="18" y="15" width="22" height="3" rx="1.5" fill="#38BDF8"/>
-        <text class="cz" x="18" y="58" font-size="31" fill="#F8FAFC">4d</text>
+        <text class="cz" x="18" y="58" font-size="31" fill="#F8FAFC">3d</text>
         <text class="jb" x="18" y="79" font-size="9.8" font-weight="700" fill="#94A3B8" letter-spacing="1.4">LONGEST STREAK</text>
       </g>
     </g>
@@ -275,26 +275,26 @@ text{font-family:'JBM',ui-monospace,Menlo,Consolas,monospace}
     <g transform="translate(866, 304)">
       <rect x="0" y="-18" width="352" height="42" rx="10" fill="#080E0B" stroke="#1B2E26" stroke-width="1"/>
       <circle cx="16" cy="3" r="3.5" fill="#10B981"/>
-      <text class="sg" x="30" y="7" font-size="13" fill="#F1F5F9">rankeminence.com</text>
-      <text class="jb" x="338" y="7" text-anchor="end" font-size="10.5" fill="#D4AF37">HTML</text>
+      <text class="sg" x="30" y="7" font-size="13" fill="#F1F5F9">anasmujahid65-crypto</text>
+      <text class="jb" x="338" y="7" text-anchor="end" font-size="10.5" fill="#D4AF37">Web</text>
     </g>
     <g transform="translate(866, 358)">
       <rect x="0" y="-18" width="352" height="42" rx="10" fill="#080E0B" stroke="#1B2E26" stroke-width="1"/>
       <circle cx="16" cy="3" r="3.5" fill="#10B981"/>
-      <text class="sg" x="30" y="7" font-size="13" fill="#F1F5F9">khalis-bazaar</text>
+      <text class="sg" x="30" y="7" font-size="13" fill="#F1F5F9">rankeminence.com</text>
       <text class="jb" x="338" y="7" text-anchor="end" font-size="10.5" fill="#D4AF37">HTML</text>
     </g>
     <g transform="translate(866, 412)">
       <rect x="0" y="-18" width="352" height="42" rx="10" fill="#080E0B" stroke="#1B2E26" stroke-width="1"/>
       <circle cx="16" cy="3" r="3.5" fill="#10B981"/>
-      <text class="sg" x="30" y="7" font-size="13" fill="#F1F5F9">book</text>
-      <text class="jb" x="338" y="7" text-anchor="end" font-size="10.5" fill="#D4AF37">Swift</text>
+      <text class="sg" x="30" y="7" font-size="13" fill="#F1F5F9">khalis-bazaar</text>
+      <text class="jb" x="338" y="7" text-anchor="end" font-size="10.5" fill="#D4AF37">HTML</text>
     </g>
     <g transform="translate(866, 466)">
       <rect x="0" y="-18" width="352" height="42" rx="10" fill="#080E0B" stroke="#1B2E26" stroke-width="1"/>
       <circle cx="16" cy="3" r="3.5" fill="#10B981"/>
-      <text class="sg" x="30" y="7" font-size="13" fill="#F1F5F9">khalis-bazaar122</text>
-      <text class="jb" x="338" y="7" text-anchor="end" font-size="10.5" fill="#D4AF37">HTML</text>
+      <text class="sg" x="30" y="7" font-size="13" fill="#F1F5F9">book</text>
+      <text class="jb" x="338" y="7" text-anchor="end" font-size="10.5" fill="#D4AF37">Swift</text>
     </g>
 
     <rect x="1" y="1" width="1278" height="578" rx="21" fill="none" stroke="url(#tEdge)" stroke-width="1.8"/>
