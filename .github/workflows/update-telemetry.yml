@@ -35,5 +35,6 @@ jobs:
           git add assets/dossier.svg assets/contribution-matrix.svg
           if ! git diff --staged --quiet; then
             git commit -m "chore(telemetry): refresh Citadel telemetry & forge lattice"
+            git pull --rebase origin main
             git push
           fi
