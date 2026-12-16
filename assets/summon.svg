@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 210" width="1280" height="210" role="img" aria-label="Summon Me — Sovereign Dispatch">
+  <title>Summon Me — Sovereign Dispatch</title>
+  <desc>Contact and dispatch banner inviting collaborators and clients to reach Anas.</desc>
+  <defs>
+    <style>
+      .serif { font-family: 'Cinzel', 'Palatino Linotype', 'Book Antiqua', Georgia, serif; font-weight: 700; }
+      .sans  { font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif; }
+      .mono  { font-family: 'JetBrains Mono', 'Cascadia Code', ui-monospace, SFMono-Regular, Consolas, monospace; }
+
+      @keyframes enterUp {
+        from { opacity: 0; transform: translateY(10px); }
+        to   { opacity: 1; transform: translateY(0); }
+      }
+      @keyframes ripple {
+        0%   { r: 8; opacity: 0.75; }
+        100% { r: 34; opacity: 0; }
+      }
+      .head { animation: enterUp 0.6s cubic-bezier(0.23, 1, 0.32, 1) 0.05s both; }
+      .rip1 { animation: ripple 2.8s cubic-bezier(0.23, 1, 0.32, 1) infinite; }
+      .rip2 { animation: ripple 2.8s cubic-bezier(0.23, 1, 0.32, 1) 1.4s infinite; }
+
+      @media (prefers-reduced-motion: reduce) {
+        * { animation: none !important; opacity: 1 !important; transform: none !important; }
+      }
+    </style>
+
+    <linearGradient id="sBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090C10"/>
+      <stop offset="100%" stop-color="#10171D"/>
+    </linearGradient>
+    <linearGradient id="sEdge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#D4AF37" stop-opacity="0.6"/>
+      <stop offset="50%" stop-color="#27323F"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0.65"/>
+    </linearGradient>
+    <clipPath id="sClip"><rect width="1280" height="210" rx="20"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#sClip)">
+    <rect width="1280" height="210" fill="url(#sBg)"/>
+
+    <!-- Left Beacon Signal -->
+    <g transform="translate(110, 105)">
+      <circle cx="0" cy="0" r="44" fill="#10B981" fill-opacity="0.06" stroke="#25303D" stroke-width="1"/>
+      <circle class="rip1" cx="0" cy="0" r="8" fill="none" stroke="#10B981" stroke-width="1.5"/>
+      <circle class="rip2" cx="0" cy="0" r="8" fill="none" stroke="#D4AF37" stroke-width="1.2"/>
+      <circle cx="0" cy="0" r="9" fill="#10B981"/>
+      <circle cx="0" cy="0" r="4" fill="#F8FAFC"/>
+    </g>
+
+    <!-- Copy -->
+    <g transform="translate(188, 62)">
+    <g class="head">
+      <text class="mono" x="0" y="0" font-size="12" font-weight="700" fill="#D4AF37" letter-spacing="2.4">// SECTION 05 · SUMMON ME</text>
+      <text class="serif" x="0" y="40" font-size="32" fill="#F8FAFC" letter-spacing="1">OPEN A CHANNEL TO THE CITADEL</text>
+      <text class="sans" x="0" y="74" font-size="16" fill="#94A3B8">Building SaaS tools, full-stack Django &amp; React platforms, or digital ventures? Send a dispatch via the portals below.</text>
+      <text class="mono" x="0" y="104" font-size="12" fill="#34D399" letter-spacing="1.2">STATUS: ACCEPTING STRATEGIC BUILDS &amp; PRODUCT COLLABORATIONS</text>
+    </g>
+    </g>
+
+    <rect x="1" y="1" width="1278" height="208" rx="19" fill="none" stroke="url(#sEdge)" stroke-width="1.8"/>
+  </g>
+</svg>

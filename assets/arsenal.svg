@@ -1,0 +1,235 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 450" width="1280" height="450" role="img" aria-label="The Arsenal — Tech Stack">
+  <title>The Arsenal — Tech Stack</title>
+  <desc>Anas's technical stack organized into four sovereign vaults beside an animated arcane core reactor.</desc>
+  <defs>
+    <style>
+      .serif { font-family: 'Cinzel', 'Palatino Linotype', 'Book Antiqua', Georgia, serif; font-weight: 700; }
+      .sans  { font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif; }
+      .mono  { font-family: 'JetBrains Mono', 'Cascadia Code', ui-monospace, SFMono-Regular, Consolas, monospace; }
+
+      @keyframes enterUp {
+        from { opacity: 0; transform: translateY(12px); }
+        to   { opacity: 1; transform: translateY(0); }
+      }
+      @keyframes corePulse {
+        0%, 100% { transform: scale(1); opacity: 0.85; }
+        50%      { transform: scale(1.06); opacity: 1; }
+      }
+      @keyframes spinSlow { to { transform: rotate(360deg); } }
+
+      .head { animation: enterUp 0.6s cubic-bezier(0.23, 1, 0.32, 1) 0.04s both; }
+      .v1   { animation: enterUp 0.55s cubic-bezier(0.23, 1, 0.32, 1) 0.14s both; }
+      .v2   { animation: enterUp 0.55s cubic-bezier(0.23, 1, 0.32, 1) 0.21s both; }
+      .v3   { animation: enterUp 0.55s cubic-bezier(0.23, 1, 0.32, 1) 0.27s both; }
+      .v4   { animation: enterUp 0.55s cubic-bezier(0.23, 1, 0.32, 1) 0.32s both; }
+      .core { transform-box: fill-box; transform-origin: center; animation: corePulse 4s ease-in-out infinite; }
+      .halo { transform-box: fill-box; transform-origin: center; animation: spinSlow 24s linear infinite; }
+
+      @media (prefers-reduced-motion: reduce) {
+        * { animation: none !important; opacity: 1 !important; transform: none !important; }
+      }
+    </style>
+
+    <linearGradient id="aBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#090C10"/>
+      <stop offset="100%" stop-color="#0E141B"/>
+    </linearGradient>
+    <linearGradient id="aEdge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#D4AF37" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#27323F"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0.6"/>
+    </linearGradient>
+    <radialGradient id="reactorGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.9"/>
+      <stop offset="55%" stop-color="#059669" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#064E3B" stop-opacity="0.1"/>
+    </radialGradient>
+    <radialGradient id="reactorAura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#090C10" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="aDots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="0.85" fill="#94A3B8" fill-opacity="0.13"/>
+    </pattern>
+
+    <!-- Three tilted elliptical orbit paths centered at (240, 260) -->
+    <path id="orbA" d="M 400 260 A 160 74 0 1 1 80 260 A 160 74 0 1 1 400 260 Z"/>
+    <path id="orbB" d="M 320 398 A 160 74 60 1 1 160 122 A 160 74 60 1 1 320 398 Z"/>
+    <path id="orbC" d="M 160 398 A 160 74 120 1 1 320 122 A 160 74 120 1 1 160 398 Z"/>
+
+    <clipPath id="aClip"><rect width="1280" height="450" rx="20"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#aClip)">
+    <rect width="1280" height="450" fill="url(#aBg)"/>
+    <rect width="1280" height="450" fill="url(#aDots)"/>
+
+    <!-- Header -->
+    <g transform="translate(44, 48)">
+    <g class="head">
+      <text class="mono" x="0" y="0" font-size="12" font-weight="700" fill="#D4AF37" letter-spacing="2.4">// SECTION 02 · THE ARSENAL</text>
+      <text class="serif" x="0" y="38" font-size="30" fill="#F8FAFC" letter-spacing="1.1">INSTRUMENTS OF DOMINION</text>
+    </g>
+    </g>
+
+    <line x1="476" y1="98" x2="476" y2="412" stroke="#222C38" stroke-width="1"/>
+
+    <!-- LEFT: ARCANE REACTOR ORBITAL VISUAL -->
+    <circle cx="240" cy="260" r="170" fill="url(#reactorAura)"/>
+
+    <!-- Orbit Rings -->
+    <g fill="none" stroke-width="1.4">
+      <use href="#orbA" stroke="#10B981" stroke-opacity="0.32"/>
+      <use href="#orbB" stroke="#D4AF37" stroke-opacity="0.28"/>
+      <use href="#orbC" stroke="#34D399" stroke-opacity="0.24"/>
+    </g>
+
+    <!-- Central Sovereign Core -->
+    <g transform="translate(240, 260)">
+      <circle class="halo" r="56" fill="none" stroke="#D4AF37" stroke-opacity="0.45" stroke-width="1.2" stroke-dasharray="6 6"/>
+      <circle class="core" r="38" fill="url(#reactorGlow)" stroke="#34D399" stroke-width="1.5"/>
+      <polygon points="0,-24 21,-12 21,12 0,24 -21,12 -21,-12" fill="#0B1114" stroke="#D4AF37" stroke-width="1.4"/>
+      <text class="mono" x="0" y="4" text-anchor="middle" font-size="11" font-weight="700" fill="#F8FAFC">CORE</text>
+    </g>
+
+    <!-- Orbiting Tech Nodes -->
+    <g>
+      <animateMotion dur="14s" repeatCount="indefinite"><mpath href="#orbA"/></animateMotion>
+      <circle r="20" fill="#121820" stroke="#10B981" stroke-width="1.6"/>
+      <text class="mono" x="0" y="4" text-anchor="middle" font-size="11" font-weight="700" fill="#34D399">DJ</text>
+    </g>
+    <g>
+      <animateMotion dur="14s" begin="-7s" repeatCount="indefinite"><mpath href="#orbA"/></animateMotion>
+      <circle r="20" fill="#121820" stroke="#D4AF37" stroke-width="1.6"/>
+      <text class="mono" x="0" y="4" text-anchor="middle" font-size="11" font-weight="700" fill="#F5D061">PY</text>
+    </g>
+    <g>
+      <animateMotion dur="18s" begin="-4s" repeatCount="indefinite"><mpath href="#orbB"/></animateMotion>
+      <circle r="20" fill="#121820" stroke="#38BDF8" stroke-width="1.6"/>
+      <text class="mono" x="0" y="4" text-anchor="middle" font-size="11" font-weight="700" fill="#38BDF8">TS</text>
+    </g>
+    <g>
+      <animateMotion dur="18s" begin="-13s" repeatCount="indefinite"><mpath href="#orbB"/></animateMotion>
+      <circle r="20" fill="#121820" stroke="#10B981" stroke-width="1.6"/>
+      <text class="mono" x="0" y="4" text-anchor="middle" font-size="11" font-weight="700" fill="#6EE7B7">RE</text>
+    </g>
+    <g>
+      <animateMotion dur="22s" begin="-9s" repeatCount="indefinite"><mpath href="#orbC"/></animateMotion>
+      <circle r="18" fill="#121820" stroke="#94A3B8" stroke-width="1.5"/>
+      <text class="mono" x="0" y="4" text-anchor="middle" font-size="10.5" font-weight="700" fill="#E2E8F0">PG</text>
+    </g>
+
+    <!-- RIGHT: 4 CATEGORIZED GUNMETAL VAULTS -->
+    <!-- Vault 1: Backend & Architecture -->
+    <g transform="translate(514, 108)">
+    <g class="v1">
+      <rect x="0" y="0" width="354" height="142" rx="14" fill="#131922" stroke="#25303D" stroke-width="1.2"/>
+      <rect x="18" y="18" width="26" height="3" rx="1.5" fill="#10B981"/>
+      <text class="mono" x="18" y="42" font-size="12" font-weight="700" fill="#34D399" letter-spacing="1.6">01 · BACKEND &amp; ARCHITECTURE</text>
+      <!-- Chips -->
+      <g transform="translate(18, 58)">
+        <rect x="0" y="0" width="92" height="30" rx="8" fill="#0B1117" stroke="#27323F"/>
+        <text class="sans" x="46" y="20" text-anchor="middle" font-size="12.5" font-weight="600" fill="#F1F5F9">Django</text>
+
+        <rect x="102" y="0" width="94" height="30" rx="8" fill="#0B1117" stroke="#27323F"/>
+        <text class="sans" x="149" y="20" text-anchor="middle" font-size="12.5" font-weight="600" fill="#F1F5F9">Python</text>
+
+        <rect x="206" y="0" width="112" height="30" rx="8" fill="#0B1117" stroke="#27323F"/>
+        <text class="sans" x="262" y="20" text-anchor="middle" font-size="12.5" font-weight="600" fill="#F1F5F9">Django REST</text>
+
+        <rect x="0" y="38" width="116" height="30" rx="8" fill="#0B1117" stroke="#27323F"/>
+        <text class="sans" x="58" y="58" text-anchor="middle" font-size="12.5" font-weight="600" fill="#CBD5E1">PostgreSQL</text>
+
+        <rect x="126" y="38" width="102" height="30" rx="8" fill="#0B1117" stroke="#27323F"/>
+        <text class="sans" x="177" y="58" text-anchor="middle" font-size="12.5" font-weight="600" fill="#CBD5E1">REST APIs</text>
+
+        <rect x="238" y="38" width="80" height="30" rx="8" fill="#0B1117" stroke="#27323F"/>
+        <text class="sans" x="278" y="58" text-anchor="middle" font-size="12.5" font-weight="600" fill="#CBD5E1">Redis</text>
+      </g>
+    </g>
+    </g>
+
+    <!-- Vault 2: Frontend & Interface Craft -->
+    <g transform="translate(886, 108)">
+    <g class="v2">
+      <rect x="0" y="0" width="354" height="142" rx="14" fill="#131922" stroke="#25303D" stroke-width="1.2"/>
+      <rect x="18" y="18" width="26" height="3" rx="1.5" fill="#D4AF37"/>
+      <text class="mono" x="18" y="42" font-size="12" font-weight="700" fill="#F5D061" letter-spacing="1.6">02 · FRONTEND &amp; ARCANE UI</text>
+      <g transform="translate(18, 58)">
+        <rect x="0" y="0" width="84" height="30" rx="8" fill="#0B1117" stroke="#27323F"/>
+        <text class="sans" x="42" y="20" text-anchor="middle" font-size="12.5" font-weight="600" fill="#F1F5F9">React</text>
+
+        <rect x="94" y="0" width="116" height="30" rx="8" fill="#0B1117" stroke="#27323F"/>
+        <text class="sans" x="152" y="20" text-anchor="middle" font-size="12.5" font-weight="600" fill="#F1F5F9">TypeScript</text>
+
+        <rect x="220" y="0" width="98" height="30" rx="8" fill="#0B1117" stroke="#27323F"/>
+        <text class="sans" x="269" y="20" text-anchor="middle" font-size="12.5" font-weight="600" fill="#F1F5F9">Next.js</text>
+
+        <rect x="0" y="38" width="114" height="30" rx="8" fill="#0B1117" stroke="#27323F"/>
+        <text class="sans" x="57" y="58" text-anchor="middle" font-size="12.5" font-weight="600" fill="#CBD5E1">Tailwind CSS</text>
+
+        <rect x="124" y="38" width="102" height="30" rx="8" fill="#0B1117" stroke="#27323F"/>
+        <text class="sans" x="175" y="58" text-anchor="middle" font-size="12.5" font-weight="600" fill="#CBD5E1">HTML / CSS</text>
+
+        <rect x="236" y="38" width="82" height="30" rx="8" fill="#0B1117" stroke="#27323F"/>
+        <text class="sans" x="277" y="58" text-anchor="middle" font-size="12.5" font-weight="600" fill="#CBD5E1">SVG</text>
+      </g>
+    </g>
+    </g>
+
+    <!-- Vault 3: Infrastructure & Ops -->
+    <g transform="translate(514, 268)">
+    <g class="v3">
+      <rect x="0" y="0" width="354" height="142" rx="14" fill="#131922" stroke="#25303D" stroke-width="1.2"/>
+      <rect x="18" y="18" width="26" height="3" rx="1.5" fill="#38BDF8"/>
+      <text class="mono" x="18" y="42" font-size="12" font-weight="700" fill="#38BDF8" letter-spacing="1.6">03 · INFRASTRUCTURE &amp; OPS</text>
+      <g transform="translate(18, 58)">
+        <rect x="0" y="0" width="88" height="30" rx="8" fill="#0B1117" stroke="#27323F"/>
+        <text class="sans" x="44" y="20" text-anchor="middle" font-size="12.5" font-weight="600" fill="#F1F5F9">Docker</text>
+
+        <rect x="98" y="0" width="84" height="30" rx="8" fill="#0B1117" stroke="#27323F"/>
+        <text class="sans" x="140" y="20" text-anchor="middle" font-size="12.5" font-weight="600" fill="#F1F5F9">Linux</text>
+
+        <rect x="192" y="0" width="126" height="30" rx="8" fill="#0B1117" stroke="#27323F"/>
+        <text class="sans" x="255" y="20" text-anchor="middle" font-size="12.5" font-weight="600" fill="#F1F5F9">GitHub Actions</text>
+
+        <rect x="0" y="38" width="88" height="30" rx="8" fill="#0B1117" stroke="#27323F"/>
+        <text class="sans" x="44" y="58" text-anchor="middle" font-size="12.5" font-weight="600" fill="#CBD5E1">Nginx</text>
+
+        <rect x="98" y="38" width="76" height="30" rx="8" fill="#0B1117" stroke="#27323F"/>
+        <text class="sans" x="136" y="58" text-anchor="middle" font-size="12.5" font-weight="600" fill="#CBD5E1">Git</text>
+
+        <rect x="184" y="38" width="134" height="30" rx="8" fill="#0B1117" stroke="#27323F"/>
+        <text class="sans" x="251" y="58" text-anchor="middle" font-size="12.5" font-weight="600" fill="#CBD5E1">Cloud Deploy</text>
+      </g>
+    </g>
+    </g>
+
+    <!-- Vault 4: Product & Venture Craft -->
+    <g transform="translate(886, 268)">
+    <g class="v4">
+      <rect x="0" y="0" width="354" height="142" rx="14" fill="#131922" stroke="#25303D" stroke-width="1.2"/>
+      <rect x="18" y="18" width="26" height="3" rx="1.5" fill="#34D399"/>
+      <text class="mono" x="18" y="42" font-size="12" font-weight="700" fill="#6EE7B7" letter-spacing="1.6">04 · VENTURE &amp; PRODUCT</text>
+      <g transform="translate(18, 58)">
+        <rect x="0" y="0" width="116" height="30" rx="8" fill="#0B1117" stroke="#27323F"/>
+        <text class="sans" x="58" y="20" text-anchor="middle" font-size="12.5" font-weight="600" fill="#F1F5F9">Technical SEO</text>
+
+        <rect x="126" y="0" width="96" height="30" rx="8" fill="#0B1117" stroke="#27323F"/>
+        <text class="sans" x="174" y="20" text-anchor="middle" font-size="12.5" font-weight="600" fill="#F1F5F9">Web Perf</text>
+
+        <rect x="232" y="0" width="86" height="30" rx="8" fill="#0B1117" stroke="#27323F"/>
+        <text class="sans" x="275" y="20" text-anchor="middle" font-size="12.5" font-weight="600" fill="#F1F5F9">UI Craft</text>
+
+        <rect x="0" y="38" width="150" height="30" rx="8" fill="#0B1117" stroke="#27323F"/>
+        <text class="sans" x="75" y="58" text-anchor="middle" font-size="12.5" font-weight="600" fill="#CBD5E1">Browser Utilities</text>
+
+        <rect x="160" y="38" width="158" height="30" rx="8" fill="#0B1117" stroke="#27323F"/>
+        <text class="sans" x="239" y="58" text-anchor="middle" font-size="12.5" font-weight="600" fill="#CBD5E1">Product Strategy</text>
+      </g>
+    </g>
+    </g>
+
+    <rect x="1" y="1" width="1278" height="448" rx="19" fill="none" stroke="url(#aEdge)" stroke-width="1.8"/>
+  </g>
+</svg>

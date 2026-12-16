@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 340" width="1280" height="340" role="img" aria-label="The Decree — About Anas">
+  <title>The Decree — About Anas</title>
+  <desc>Anas's Sovereign Decree introducing his work as a developer and digital entrepreneur from Pakistan.</desc>
+  <defs>
+    <style>
+      .serif { font-family: 'Cinzel', 'Palatino Linotype', 'Book Antiqua', Georgia, serif; font-weight: 700; }
+      .sans  { font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif; }
+      .mono  { font-family: 'JetBrains Mono', 'Cascadia Code', ui-monospace, SFMono-Regular, Consolas, monospace; }
+
+      @keyframes enterUp {
+        from { opacity: 0; transform: translateY(12px); }
+        to   { opacity: 1; transform: translateY(0); }
+      }
+      @keyframes sweep {
+        0%   { transform: translateX(-220px); opacity: 0; }
+        15%  { opacity: 0.7; }
+        85%  { opacity: 0.7; }
+        100% { transform: translateX(1380px); opacity: 0; }
+      }
+      @keyframes pulse {
+        0%, 100% { opacity: 0.35; }
+        50%      { opacity: 0.95; }
+      }
+
+      .lead  { animation: enterUp 0.6s cubic-bezier(0.23, 1, 0.32, 1) 0.05s both; }
+      .body1 { animation: enterUp 0.55s cubic-bezier(0.23, 1, 0.32, 1) 0.16s both; }
+      .body2 { animation: enterUp 0.55s cubic-bezier(0.23, 1, 0.32, 1) 0.25s both; }
+      .pills { animation: enterUp 0.55s cubic-bezier(0.23, 1, 0.32, 1) 0.34s both; }
+      .scan  { animation: sweep 7.5s linear infinite; }
+      .rune  { animation: pulse 3.6s ease-in-out infinite; }
+
+      @media (prefers-reduced-motion: reduce) {
+        * { animation: none !important; opacity: 1 !important; transform: none !important; }
+      }
+    </style>
+
+    <linearGradient id="dBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090C10"/>
+      <stop offset="100%" stop-color="#11171D"/>
+    </linearGradient>
+    <linearGradient id="dEdge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#27323F"/>
+      <stop offset="100%" stop-color="#D4AF37" stop-opacity="0.6"/>
+    </linearGradient>
+    <linearGradient id="scanLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#10B981" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="dDots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="0.85" fill="#94A3B8" fill-opacity="0.14"/>
+    </pattern>
+    <clipPath id="dClip"><rect width="1280" height="340" rx="20"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#dClip)">
+    <rect width="1280" height="340" fill="url(#dBg)"/>
+    <rect width="1280" height="340" fill="url(#dDots)"/>
+
+    <!-- Top Arcane Scanner Hairline -->
+    <rect class="scan" x="0" y="1" width="180" height="2.5" fill="url(#scanLine)"/>
+
+    <!-- Left Architectural Plaque -->
+    <g transform="translate(44, 42)">
+      <rect x="0" y="0" width="320" height="256" rx="16" fill="#131922" stroke="#25303D" stroke-width="1.2"/>
+      <!-- Geometric Seal -->
+      <g transform="translate(160, 96)">
+        <polygon points="0,-54 47,-27 47,27 0,54 -47,27 -47,-27" fill="#0B1215" stroke="#D4AF37" stroke-opacity="0.7" stroke-width="1.5"/>
+        <polygon points="0,-40 35,-20 35,20 0,40 -35,20 -35,-20" fill="none" stroke="#10B981" stroke-opacity="0.65" stroke-width="1.2"/>
+        <path class="rune" d="M 0 -24 L 20 16 L -20 16 Z" fill="none" stroke="#34D399" stroke-width="2" stroke-linejoin="round"/>
+        <circle cx="0" cy="4" r="4" fill="#D4AF37"/>
+      </g>
+      <text class="mono" x="160" y="178" text-anchor="middle" font-size="11" font-weight="700" fill="#D4AF37" letter-spacing="2.2">PROTOCOL // 01</text>
+      <text class="sans" x="160" y="204" text-anchor="middle" font-size="16" font-weight="700" fill="#F1F5F9">Developer &amp; Founder</text>
+      <text class="mono" x="160" y="227" text-anchor="middle" font-size="11.5" fill="#94A3B8">Origin: Pakistan · GMT+5</text>
+    </g>
+
+    <!-- Right Decree Content -->
+    <g transform="translate(404, 46)">
+      <g class="lead">
+        <text class="mono" x="0" y="14" font-size="12" font-weight="700" fill="#10B981" letter-spacing="2.4">// SECTION 01 · THE DECREE</text>
+        <text class="serif" x="0" y="54" font-size="32" fill="#F8FAFC" letter-spacing="1.2">SCIENCE OF CODE. ARCANA OF DESIGN.</text>
+      </g>
+
+      <g class="body1">
+        <text class="sans" x="0" y="96" font-size="17" fill="#CBD5E1">I am <tspan fill="#F8FAFC" font-weight="700">Anas</tspan> — a full-stack developer and digital entrepreneur forging independent products</text>
+        <text class="sans" x="0" y="122" font-size="17" fill="#CBD5E1">from <tspan fill="#34D399" font-weight="600">Pakistan</tspan>. I reject bloated abstractions and half-built demos.</text>
+      </g>
+
+      <g class="body2">
+        <text class="sans" x="0" y="160" font-size="16.5" fill="#94A3B8">Every system I raise unites <tspan fill="#F1F5F9" font-weight="600">Django</tspan> discipline on the server with <tspan fill="#F1F5F9" font-weight="600">React &amp; TypeScript</tspan> precision</text>
+        <text class="sans" x="0" y="185" font-size="16.5" fill="#94A3B8">on the surface — building self-sustaining web utilities, media platforms, and digital ventures.</text>
+      </g>
+
+      <!-- Three Sovereign Pillars -->
+      <g transform="translate(0, 214)">
+      <g class="pills">
+        <g>
+          <rect x="0" y="0" width="254" height="42" rx="10" fill="#131922" stroke="#25303D"/>
+          <circle cx="18" cy="21" r="4" fill="#10B981"/>
+          <text class="mono" x="32" y="25" font-size="12" font-weight="600" fill="#E2E8F0">ENGINEERED FOR SPEED</text>
+        </g>
+        <g transform="translate(272, 0)">
+          <rect x="0" y="0" width="258" height="42" rx="10" fill="#131922" stroke="#25303D"/>
+          <circle cx="18" cy="21" r="4" fill="#D4AF37"/>
+          <text class="mono" x="32" y="25" font-size="12" font-weight="600" fill="#E2E8F0">SHIPPED AS REAL PRODUCTS</text>
+        </g>
+        <g transform="translate(548, 0)">
+          <rect x="0" y="0" width="276" height="42" rx="10" fill="#131922" stroke="#25303D"/>
+          <circle cx="18" cy="21" r="4" fill="#34D399"/>
+          <text class="mono" x="32" y="25" font-size="12" font-weight="600" fill="#E2E8F0">BUILT TO OWN THE DOMAIN</text>
+        </g>
+      </g>
+      </g>
+    </g>
+
+    <rect x="1" y="1" width="1278" height="338" rx="19" fill="none" stroke="url(#dEdge)" stroke-width="1.8"/>
+  </g>
+</svg>
