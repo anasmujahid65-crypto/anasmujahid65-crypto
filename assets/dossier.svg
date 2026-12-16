@@ -217,7 +217,7 @@ text{font-family:'JBM',ui-monospace,Menlo,Consolas,monospace}
       <g class="tile" style="animation-delay:0.20s">
         <rect x="0" y="0" width="194" height="94" rx="14" fill="#0B1310" stroke="#1E352B" stroke-width="1.2"/>
         <rect x="18" y="15" width="22" height="3" rx="1.5" fill="#D4AF37"/>
-        <text class="cz" x="18" y="58" font-size="31" fill="#F8FAFC">94</text>
+        <text class="cz" x="18" y="58" font-size="31" fill="#F8FAFC">95</text>
         <text class="jb" x="18" y="79" font-size="9.8" font-weight="700" fill="#94A3B8" letter-spacing="1.4">1Y COMMITS</text>
       </g>
     </g>
